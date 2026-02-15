@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+
+  
+}
+body{
+    background-image: url("ChatGPT\ Image\ Feb\ 15\,\ 2026\,\ 12_19_52\ PM.png");
+}
+
+
+.hero {
+    display: flex;
+    padding: 60px;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.main {
+    display: flex;
+
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+
+
+
+}
+
+.first {
+ display: flex;
+ background-color: rgba(255, 255, 255, 0.548);
+ 
+ height: 400px;
+ justify-content: flex-start;
+ align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    
+
+
+}
+/* .second{
+     background-color: rgba(198, 255, 124, 0.836);
+} */
+
+.login-card {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.brandtext {
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: #397fee;
+    border: none;
+}
+
+.login-btn:hover {
+    background-color: #2563eb;
+}
+/* ===== LOST & FOUND PAGE ISOLATED STYLING ===== */
+
+.lf-page{
+  background: #f3f5f9;
+  padding: 40px 20px;
+}
+
+/* sirf is page ke andar apply hoga */
+.lf-page *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.lf-wrapper{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lf-card{
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.lf-card-header{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.lf-icon{
+  color: #28a745;
+  font-size: 24px;
+}
+
+.lf-card-body{
+  padding: 20px;
+}
+
+.lf-card-body h3{
+  margin-bottom: 15px;
+}
+
+.lf-form-group{
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.lf-form-group input,
+.lf-form-group select,
+.lf-form-group textarea{
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.lf-row{
+  display: flex;
+  gap: 10px;
+}
+
+.lf-urgency{
+  display: flex;
+  justify-content: space-between;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.lf-urgency-option{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lf-urgency-option span{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.low span{background: green;}
+.medium span{background: orange;}
+.high span{background: red;}
+
+.lf-btn{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2f6fe4;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+
+@media(max-width:600px){
+  .lf-row{
+    flex-direction: column;
+  }
+}
